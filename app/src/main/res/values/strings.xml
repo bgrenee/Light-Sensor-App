@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LightSens</string>
+    <string name="Light_Level">Light Level: %1$.2f LX</string>
+</resources>
